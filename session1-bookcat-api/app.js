@@ -183,7 +183,6 @@ app.get('/books', async (req, res) => {
     }
 });
 
-
 // GET one book by ISBN
 app.get('/books/:isbn', async (req, res) => {
     let connection;
